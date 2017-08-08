@@ -1,1 +1,3 @@
-Welcome to the mnet wiki!
+# "Installation":#installation
+
+h2. <a name="wiki-frontend-install"></a>Installation
